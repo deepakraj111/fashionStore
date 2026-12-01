@@ -1,0 +1,346 @@
+
+
+/* =================================
+   PRODUCT LISTING PAGE
+================================= */
+
+/* ==============================
+   PRODUCT LISTING HEADER
+================================= */
+
+.listing-header {
+    text-align: center;
+    padding: 55px 20px 35px;
+    background-color: #F7F3ED;
+}
+
+.listing-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #292724;
+    margin-bottom: 12px;
+}
+
+.listing-header p {
+    color: #77736E;
+    font-size: 15px;
+}
+
+/* ==============================
+   MAIN CONTAINER
+================================= */
+
+.product-listing-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 45px 25px 70px;
+}
+
+/* ==============================
+   LISTING TOP BAR
+================================= */
+
+.listing-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #E8E2D9;
+    padding-bottom: 20px;
+}
+
+.listing-topbar h2 {
+    font-size: 25px;
+    color: #292724;
+    margin-bottom: 7px;
+}
+
+.listing-topbar p {
+    color: #77736E;
+    font-size: 14px;
+}
+
+/* ==============================
+   PRODUCT FILTER FORM
+================================= */
+
+.filter-form {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 25px;
+    margin-bottom: 40px;
+    background-color: #F7F3ED;
+    border: 1px solid #E8E2D9;
+    border-radius: 6px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.filter-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #292724;
+}
+
+.filter-group input,
+.filter-group select {
+    width: 100%;
+    height: 43px;
+    padding: 0 12px;
+    border: 1px solid #E8E2D9;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+    color: #292724;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+    border-color: #668F8D;
+    box-shadow: 0 0 0 2px rgba(102, 143, 141, 0.12);
+}
+
+.filter-group input::placeholder {
+    color: #A39D95;
+}
+
+/* Filter Buttons */
+
+.filter-actions {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    grid-column: 1 / -1;
+    margin-top: 5px;
+}
+
+.filter-button,
+.clear-filter-button {
+    min-height: 42px;
+    padding: 0 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-button {
+    background-color: #668F8D;
+    color: #FFFFFF;
+    border: 1px solid #668F8D;
+}
+
+.filter-button:hover {
+    background-color: #4F7472;
+    border-color: #4F7472;
+}
+
+.clear-filter-button {
+    background-color: #FFFFFF;
+    color: #292724;
+    border: 1px solid #E8E2D9;
+}
+
+.clear-filter-button:hover {
+    background-color: #A65D43;
+    color: #FFFFFF;
+    border-color: #A65D43;
+}
+
+/* ==============================
+   PRODUCT GRID
+================================= */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px 22px;
+}
+
+/* ==============================
+   PRODUCT CARD
+================================= */
+
+.product-card {
+    background-color: #FFFFFF;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card > a {
+    display: block;
+    overflow: hidden;
+}
+
+.product-card img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    background-color: #E9E2D8;
+}
+
+/* ==============================
+   PRODUCT INFORMATION
+================================= */
+
+.product-info {
+    padding: 15px 5px;
+}
+
+.product-brand {
+    font-size: 12px;
+    color: #77736E;
+    margin-bottom: 7px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    font-weight: 500;
+    color: #292724;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 16px;
+    font-weight: 600;
+    color: #A65D43;
+}
+
+/* ==============================
+   IMAGE PLACEHOLDER
+================================= */
+
+.product-placeholder {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #E9E2D8;
+    color: #77736E;
+    font-size: 13px;
+}
+
+/* ==============================
+   PAGINATION
+================================= */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.pagination a {
+    min-width: 38px;
+    height: 38px;
+    padding: 0 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #E8E2D9;
+    color: #292724;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.pagination a:hover,
+.pagination a.active {
+    background-color: #668F8D;
+    color: #FFFFFF;
+    border-color: #668F8D;
+}
+
+/* ==============================
+   MESSAGES
+================================= */
+
+.error-message,
+.no-products {
+    color: #A65D43;
+    text-align: center;
+    padding: 25px;
+}
+
+.no-products {
+    grid-column: 1 / -1;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 950px) {
+    .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .filter-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 12px;
+    }
+
+    .listing-header h1 {
+        font-size: 30px;
+    }
+
+    .product-card img,
+    .product-placeholder {
+        height: 210px;
+    }
+
+    .product-listing-container {
+        padding: 30px 15px 50px;
+    }
+
+    .filter-form {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 16px;
+    }
+
+    .filter-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-button,
+    .clear-filter-button {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}

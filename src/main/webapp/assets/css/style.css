@@ -1,0 +1,345 @@
+
+/* =========================================
+   FASHION STORE - GLOBAL STYLES
+   ========================================= */
+
+/* 1. Google Font */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+
+/* 2. Global Colour Variables */
+:root {
+    --primary-color: #668F8D;
+    --primary-dark: #4F7472;
+
+    --secondary-color: #A65D43;
+
+    --background-color: #F7F3ED;
+    --white-color: #FFFFFF;
+
+    --text-color: #292724;
+    --light-text-color: #77736E;
+
+    --border-color: #E8E2D9;
+
+    --transition: all 0.3s ease;
+}
+
+
+/* 3. Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* 4. Body */
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--white-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+
+/* 5. Links */
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+
+/* 6. Images */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* 7. Buttons */
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    transition: var(--transition);
+}
+
+
+/* 8. Headings */
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.2;
+    color: var(--text-color);
+}
+
+
+/* =========================================
+   NAVIGATION BAR
+   ========================================= */
+
+.main-header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 5%;
+    background-color: var(--white-color);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+
+/* Store Logo */
+.header-logo a {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.header-logo span {
+    color: var(--primary-color);
+}
+
+
+/* Navigation Links */
+.main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-navigation a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.main-navigation a:hover {
+    color: var(--primary-color);
+}
+
+
+/* Header Actions */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.header-link {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.header-link:hover {
+    color: var(--primary-color);
+}
+
+
+/* Search */
+.header-search {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+    overflow: hidden;
+    background-color: var(--background-color);
+}
+
+.header-search input {
+    width: 135px;
+    padding: 9px 12px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 12px;
+}
+
+.header-search button {
+    padding: 8px 11px;
+    background-color: transparent;
+    font-size: 16px;
+}
+
+.header-search button:hover {
+    color: var(--primary-color);
+}
+
+
+/* Cart Count */
+.cart-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 19px;
+    height: 19px;
+
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    font-size: 11px;
+    margin-left: 3px;
+}
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.main-footer {
+    background-color: #292724;
+    color: var(--white-color);
+    padding: 55px 7% 20px;
+    margin-top: 60px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+.footer-section h2 {
+    color: var(--white-color);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.footer-section h2 span {
+    color: #8FB3AE;
+}
+
+.footer-section h3 {
+    color: var(--white-color);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.footer-section p {
+    color: #C4C0BA;
+    font-size: 14px;
+    max-width: 350px;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 11px;
+}
+
+.footer-section ul li a {
+    color: #C4C0BA;
+    font-size: 14px;
+}
+
+.footer-section ul li a:hover {
+    color: var(--white-color);
+    padding-left: 4px;
+}
+
+
+/* Footer Copyright */
+.footer-bottom {
+    border-top: 1px solid #484540;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #C4C0BA;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media screen and (max-width: 1000px) {
+
+    .main-header {
+        flex-wrap: wrap;
+    }
+
+    .main-navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+}
+
+
+@media screen and (max-width: 650px) {
+
+    .main-header {
+        padding: 15px 4%;
+        gap: 15px;
+    }
+
+    .header-logo a {
+        font-size: 21px;
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+
+    .header-search input {
+        width: 90px;
+    }
+
+    .main-navigation {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .main-navigation a {
+        font-size: 12px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .main-footer {
+        padding: 40px 6% 20px;
+    }
+
+}
+
+
+/* =========================================
+   FORM ELEMENTS
+   ========================================= */
+
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline-color: var(--primary-color);
+}

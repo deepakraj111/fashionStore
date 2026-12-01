@@ -1,0 +1,254 @@
+
+/* =====================================
+   ORDER DETAILS PAGE
+===================================== */
+
+.order-details-container {
+    max-width: 1100px;
+    margin: 55px auto;
+    padding: 0 25px;
+    min-height: 500px;
+}
+
+.order-details-heading {
+    margin-bottom: 30px;
+}
+
+.order-details-heading h1 {
+    font-size: 32px;
+    color: #292724;
+    margin-bottom: 8px;
+}
+
+.order-details-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* Order Information */
+
+.order-info-card {
+    background: #ffffff;
+    border: 1px solid #e9e5df;
+    border-radius: 10px;
+    padding: 28px;
+    margin-bottom: 30px;
+}
+
+.order-info-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #eee9e2;
+}
+
+.order-info-header h2 {
+    margin-top: 7px;
+    color: #292724;
+    font-size: 21px;
+}
+
+.order-info-header p {
+    margin-top: 7px;
+    color: #555;
+}
+
+.detail-label {
+    display: block;
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.order-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding-top: 22px;
+}
+
+.order-info-item strong {
+    color: #292724;
+    font-size: 14px;
+}
+
+/* Ordered Products */
+
+.ordered-products-section,
+.delivery-address-section {
+    margin-bottom: 30px;
+}
+
+.ordered-products-section h2,
+.delivery-address-section h2 {
+    font-size: 21px;
+    color: #292724;
+    margin-bottom: 18px;
+}
+
+.ordered-products-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ordered-product-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #e9e5df;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.ordered-product-info h3 {
+    color: #292724;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.ordered-product-info p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.ordered-product-total {
+    font-size: 17px;
+    font-weight: 700;
+    color: #668F8D;
+}
+
+/* Delivery Address */
+
+.delivery-address-card {
+    background: #ffffff;
+    border: 1px solid #e9e5df;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.delivery-address-card p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Order Total */
+
+.order-total-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px;
+    background: #F7F3ED;
+    border-radius: 10px;
+    margin-bottom: 28px;
+}
+
+.order-total-section span {
+    color: #292724;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.order-total-section strong {
+    color: #A65D43;
+    font-size: 23px;
+}
+
+/* Action Buttons */
+
+.order-details-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.back-orders-btn,
+.continue-shopping-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.back-orders-btn {
+    background: #668F8D;
+    color: #ffffff;
+}
+
+.back-orders-btn:hover {
+    background: #527876;
+}
+
+.continue-shopping-btn {
+    background: #292724;
+    color: #ffffff;
+}
+
+.continue-shopping-btn:hover {
+    background: #44403b;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .order-details-container {
+        margin: 35px auto;
+        padding: 0 18px;
+    }
+
+    .order-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .order-info-header {
+        gap: 20px;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .order-details-heading h1 {
+        font-size: 26px;
+    }
+
+    .order-info-card {
+        padding: 18px;
+    }
+
+    .order-info-header {
+        flex-direction: column;
+    }
+
+    .order-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ordered-product-card {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .order-total-section {
+        gap: 15px;
+    }
+
+    .order-details-actions {
+        flex-direction: column;
+    }
+
+    .back-orders-btn,
+    .continue-shopping-btn {
+        text-align: center;
+    }
+}

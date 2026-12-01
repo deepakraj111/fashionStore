@@ -1,0 +1,18 @@
+# Maven build output
+target/
+
+# Eclipse workspace metadata
+.metadata/
+
+# Compiled Java files
+*.class
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE-specific files
+.idea/
